@@ -1,0 +1,23 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Godot 4 cache & auto-generated import metadata
+.godot/
+*.import
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Local secrets (never commit)
+.env
+.env.*
+*.key
+*.pem
+*.secret

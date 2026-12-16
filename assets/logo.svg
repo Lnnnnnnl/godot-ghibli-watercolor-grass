@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" fill="none">
+  <title>Godot Ghibli Watercolor Grass</title>
+  <defs>
+    <linearGradient id="skyGrad" x1="20" y1="16" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <linearGradient id="hillBack" x1="24" y1="56" x2="104" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="18" y1="70" x2="110" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BEF264"/>
+      <stop offset="55%" stop-color="#65A30D"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </linearGradient>
+    <clipPath id="badgeClip">
+      <rect x="14" y="14" width="100" height="100" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rounded icon canvas with ~10% built-in margin -->
+  <g clip-path="url(#badgeClip)">
+    <rect x="14" y="14" width="100" height="100" fill="url(#skyGrad)"/>
+
+    <!-- Soft Ghibli cloud puffs -->
+    <circle cx="42" cy="36" r="11" fill="#F8FAFC" opacity="0.92"/>
+    <circle cx="54" cy="33" r="13" fill="#FFFFFF" opacity="0.95"/>
+    <circle cx="66" cy="37" r="9.5" fill="#F8FAFC" opacity="0.9"/>
+    <rect x="34" y="37" width="38" height="10" rx="5" fill="#FFFFFF" opacity="0.92"/>
+
+    <!-- Warm sun glow -->
+    <circle cx="94" cy="34" r="10" fill="#FEF08A" opacity="0.95"/>
+
+    <!-- Back teal-shaded hill -->
+    <path d="M12 80 Q52 54 116 74 L116 116 L12 116 Z" fill="url(#hillBack)"/>
+
+    <!-- Front sunlit golden-lime meadow hill -->
+    <path d="M12 86 Q64 62 116 88 L116 116 L12 116 Z" fill="url(#hillFront)"/>
+
+    <!-- Wind-swept painterly grass blades -->
+    <path d="M36 96 Q40 74 52 63" stroke="#ECFCCB" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M47 98 Q53 71 68 58" stroke="#FEF9C3" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M60 99 Q67 76 82 64" stroke="#D9F99D" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M74 100 Q82 81 94 72" stroke="#ECFCCB" stroke-width="3.8" stroke-linecap="round"/>
+
+    <!-- Starry white meadow wildflowers -->
+    <circle cx="34" cy="84" r="2.6" fill="#FFFFFF"/>
+    <circle cx="56" cy="79" r="3" fill="#FEF9C3"/>
+    <circle cx="77" cy="84" r="2.5" fill="#FFFFFF"/>
+    <circle cx="91" cy="88" r="2.4" fill="#E0F2FE"/>
+  </g>
+
+  <!-- Crisp border for light/dark theme contrast -->
+  <rect x="14" y="14" width="100" height="100" rx="24" stroke="#1E293B" stroke-width="3.5" opacity="0.85"/>
+</svg>

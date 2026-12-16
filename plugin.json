@@ -1,0 +1,21 @@
+{
+  "name": "godot-ghibli-watercolor-grass",
+  "displayName": "Godot Ghibli Watercolor Grass",
+  "version": "1.0.0",
+  "description": "Studio Ghibli & Breath of the Wild style hand-painted watercolor grass seas, wind-swept reeds, and starry wildflowers for Godot 4.x Mobile — 60 FPS in 2 Draw Calls with a <= 4 KB shader and drop-in Agent Skill.",
+  "author": {
+    "name": "Lnnnnnnl",
+    "url": "https://github.com/Lnnnnnnl"
+  },
+  "homepage": "https://github.com/Lnnnnnnl/godot-ghibli-watercolor-grass",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lnnnnnnl/godot-ghibli-watercolor-grass.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Build a Ghibli-style watercolor grass meadow with wind-swept reeds and wildflowers on my Godot 4 terrain using godot-ghibli-watercolor-grass",
+    "Sync my Godot 4 terrain shader with wind_grass_wave.gdshader world-space watercolor cloud flow and player trample",
+    "Generate an Autumn or Snow biome texture pack with generate_anime_grass_textures.ps1 and bake MultiMesh grass chunks"
+  ]
+}
