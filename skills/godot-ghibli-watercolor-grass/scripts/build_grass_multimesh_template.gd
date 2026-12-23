@@ -72,7 +72,10 @@ func _initialize() -> void:
 		quit(1)
 		return
 	var grass_mm_path: String = out_dir.path_join("meadow_grass_multimesh.res")
-	ResourceSaver.save(grass_mm, grass_mm_path, ResourceSaver.FLAG_COMPRESS)
+	if ResourceSaver.save(grass_mm, grass_mm_path, ResourceSaver.FLAG_COMPRESS) != OK:
+		push_error("Failed saving " + grass_mm_path)
+		quit(1)
+		return
 
 	# 4) Bake accent reeds & starry white flowers MultiMesh (example drifts)
 	var half: float = span * 0.42
@@ -90,7 +93,10 @@ func _initialize() -> void:
 		accent_ref, span, DEFAULT_WIND_DIR, reed_clusters, flower_drifts, height_fn, normal_fn, clearance_fn
 	)
 	var accent_mm_path: String = out_dir.path_join("reeds_flowers_multimesh.res")
-	ResourceSaver.save(accent_mm, accent_mm_path, ResourceSaver.FLAG_COMPRESS)
+	if ResourceSaver.save(accent_mm, accent_mm_path, ResourceSaver.FLAG_COMPRESS) != OK:
+		push_error("Failed saving " + accent_mm_path)
+		quit(1)
+		return
 
 	print("[GHIBLI GRASS BAKE OK] grass=%d clumps (%d tris) | accents=%d (%d tris) | out=%s" % [
 		grass_mm.instance_count, grass_mm.instance_count * 8,
